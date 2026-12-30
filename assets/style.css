@@ -399,7 +399,6 @@ footer{display:grid;grid-template-columns:minmax(142px,1fr) minmax(0,860px) minm
 #samepath .project-image{object-position:50% 13%}
 #cape-physics .project-image{width:172%;height:172%;max-width:none;left:-72%;top:-30%}
 #flight-capture-studio .project-image{width:232%;height:232%;max-width:none;left:-90%;top:-23%}
-#cape-annotator .project-image{object-position:55% center}
 .inset .pair-overlay{clip-path:inset(0 0 0 56%)}
 .inset:has(.pair-overlay)::before{content:"";position:absolute;inset-block:0;left:56%;border-left:1.5px solid #fff;z-index:1;pointer-events:none}
 
